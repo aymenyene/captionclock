@@ -4,6 +4,8 @@
 
 Find timing mistakes in numbered SRT subtitles before you export a video. Runs locally with Python 3.10+ and the standard library. No installation or network connection is needed after download.
 
+![captionclock sample runs showing flagged and passing input](preview.svg)
+
 ## Quick start
 
 [Download the source](https://github.com/aymenyene/captionclock/archive/refs/heads/main.zip), extract it and open a terminal in the project folder. On Windows you can use `py` instead of `python`.
